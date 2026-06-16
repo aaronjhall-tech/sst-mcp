@@ -1,0 +1,27 @@
+{
+  "name": "sst-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Simple Scrum Tools (SST) — manage your assigned SST tasks from Claude Code and other MCP clients.",
+  "type": "module",
+  "bin": { "sst-mcp": "dist/index.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["mcp", "model-context-protocol", "scrum", "simple-scrum-tools", "claude-code"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/aaronjhall-tech/sst-mcp.git" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.20",
+    "tsx": "^4.22.4",
+    "typescript": "^5.9.3"
+  }
+}
